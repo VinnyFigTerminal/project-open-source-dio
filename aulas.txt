@@ -1,0 +1,4 @@
+# Duração em minutos; título
+20; Introdução ao Git
+50; Branches na prática
+20; Primeiro pull request
